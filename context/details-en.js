@@ -10,20 +10,22 @@ const DETAILS = {
       'Created 9+ end-to-end monitoring dashboards from scratch (CPU, RAM, Disk, Device Uptime, GPS Health, Video Profiling, Server Monitoring, Heatmap, Event Score), covering UI, filtering, charting and REST API integration.',
       'Led a chart-component unification refactor that removed about 2,100 lines of duplicated code across 19 files with no loss of features.',
       'Built the User & Asset Intelligence dashboard with visit tracking, PDF/Excel export and Sentry session-replay.',
+      'Automated unit and end-to-end tests with Jest and Playwright; documented and tracked bugs.',
       'Shipped 300+ contributions (PRs and commits) across feature work, performance optimization and production stability.'
     ],
-    tech: ['React', 'TypeScript', 'Google Maps API', 'deck.gl', 'WebGL', 'React Router', 'Recharts', 'Sentry', 'jsPDF', 'SheetJS']
+    tech: ['React', 'TypeScript', 'Google Maps API', 'deck.gl', 'WebGL', 'React Router', 'Recharts', 'Sentry', 'Jest', 'Playwright', 'jsPDF', 'SheetJS']
   },
   'x-lo-web': {
     title: 'Lo Agency', sub: 'Frontend Web Developer', when: 'NOV 2022 → JUN 2024',
-    intro: 'Delivered multilingual corporate websites for agency clients with Next.js and TypeScript, working on two major projects.',
+    intro: 'Delivered multilingual corporate websites and web apps for agency clients with Next.js, TypeScript and Vue.js, working on three projects.',
     points: [
       'Sahar Food: shipped 15+ pages and features independently (About Us, CSR, Magazine, News, Careers, Product & Category) in Next.js 13 and TypeScript, with full English, Persian and Russian support and complete RTL layout.',
       'Sahar Food: built reusable UI components (hero slider with Swiper and GSAP, navigation preloader, accordions, shared SEO module) and Persian (Jalali) calendar support, with 33 merged PRs over 13 months.',
       'Zargroup: developed 7+ CMS-backed pages using Next.js, TypeScript, REST/GraphQL and a Strapi backend with full Persian and English bilingual support (i18n and RTL).',
-      'Zargroup: rebuilt the homepage into dynamic, CMS-driven sections with responsive interactive components (modals, carousels, parallax), contributing 60+ commits in a team of 10+ engineers.'
+      'Zargroup: rebuilt the homepage into dynamic, CMS-driven sections with responsive interactive components (modals, carousels, parallax), contributing 60+ commits in a team of 10+ engineers.',
+      'Feedread: contributed to a web app for subscribing to and categorizing RSS feeds with Vue.js, Nuxt.js, Vuex and Tailwind CSS; built the layouts for the auth and app areas and the header component.'
     ],
-    tech: ['Next.js 13', 'TypeScript', 'Strapi', 'REST', 'GraphQL', 'Swiper', 'GSAP', 'i18n', 'RTL']
+    tech: ['Next.js 13', 'TypeScript', 'Vue.js', 'Nuxt.js', 'Vuex', 'Strapi', 'REST', 'GraphQL', 'Swiper', 'GSAP', 'i18n', 'RTL']
   },
   'x-lo-intern': {
     title: 'Lo Agency', sub: 'Frontend Developer Intern', when: 'APR 2022 → SEP 2022',
@@ -110,5 +112,19 @@ Object.assign(DETAILS, {
       'Team workflow with pull requests and a PR template, ESLint and Prettier for code quality, and Jest/Testing Library set up for tests.'
     ],
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'Formik', 'Yup', 'NestJS', 'TypeORM', 'PostgreSQL']
+  }
+});
+
+Object.assign(DETAILS, {
+  'p-wortschatz': {
+    title: 'Wortschatz', sub: 'Own project · 2026', when: 'EXPO / REACT NATIVE · TYPESCRIPT · SUPABASE · PWA',
+    intro: 'A vocabulary app for learning German, built end to end as a personal project. Live at <a href="https://wortschatz-de.pages.dev" target="_blank" rel="noopener">wortschatz-de.pages.dev</a>.',
+    points: [
+      'Learning with Leitner flashcards, a shared dictionary and daily reading texts.',
+      'English and Persian interface including RTL support; works offline and installs as a web app (PWA) on iPhone and Android.',
+      'Built from architecture to release with Expo/React Native, TypeScript and Supabase.',
+      'Developed with AI agents (Claude Code) in small pull requests, backed by 800+ Jest tests, strict TypeScript and CI with GitHub Actions.'
+    ],
+    tech: ['Expo', 'React Native', 'TypeScript', 'Supabase', 'PWA', 'Jest', 'GitHub Actions']
   }
 });

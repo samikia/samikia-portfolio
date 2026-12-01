@@ -1,16 +1,15 @@
 const DE = {
-  role: 'Frontend Developer · React / Next.js / Karten',
-  status: 'Offen für Arbeit',
-  lede: `Frontend Developer mit <strong>4+ Jahren</strong> Erfahrung in der Entwicklung produktiver React- und
-    TypeScript-Webanwendungen – nach dem Wechsel in die Softwareentwicklung aus einer früheren Laufbahn im Lehrberuf.
-    Meine Erfahrung reicht von mehrsprachigen Unternehmenswebsites mit CMS-gesteuerten Inhalten und wiederverwendbaren
-    Komponentenbibliotheken bis hin zu komplexen <strong>kartenbasierten Echtzeit-Monitoring-Plattformen</strong>.
-    Bei PantoHealth verantwortete ich die gesamte Google-Maps-Integrationsschicht, baute das Heatmap-Rendering mit WebGL
-    neu auf und erstellte 9+ Monitoring-Dashboards von Grund auf, dazu Refactorings, die tausende Zeilen
-    duplizierten Codes entfernten. Sicher in UI-Entwicklung, Performance-Optimierung, wiederverwendbarer
-    Architektur und State Management in agilen Remote-Teams.`,
-  lang_en: 'Englisch <b>Fließend (C2)</b>',
-  lang_de: 'Deutsch <b>Mittelstufe (B1)</b>',
+  role: 'Frontend Developer · React / Next.js / Vue.js / Karten',
+  status: 'Ab sofort in Vollzeit verfügbar',
+  lede: `Frontend Developer mit <strong>über 4 Jahren</strong> Berufserfahrung in React, TypeScript und Next.js, nach einem
+    bewussten Quereinstieg aus der Lehrtätigkeit, dazu praktische Erfahrung mit Vue.js und Nuxt.js. Die Erfahrung reicht
+    von mehrsprachigen, CMS-gestützten Unternehmenswebsites mit wiederverwendbaren Komponenten bis zu
+    <strong>komplexen Echtzeit-Monitoring-Plattformen mit Google Maps und WebGL</strong>. Bei der PantoHealth GmbH war ich
+    verantwortlich für die gesamte Kartenintegration, 9+ Monitoring-Dashboards sowie Refactorings, die rund 2.100 Zeilen
+    duplizierten Code entfernten. Stark in Performance-Optimierung, sauberer UI-Architektur und der Zusammenarbeit in
+    agilen Teams.`,
+  lang_en: 'Englisch <b>Fließend (C1)</b>',
+  lang_de: 'Deutsch <b>Gute Kenntnisse (B1)</b>',
   lang_fa: 'Persisch <b>Muttersprache</b>',
   edu_ma: 'Ausbildung <b>M.A. Englischdidaktik · Islamic Azad University, 2011–2016</b>',
   edu_ba: '<b>B.A. Englische Literatur · Jahad Daneshgahi University, 2006–2011</b>',
@@ -20,7 +19,7 @@ const DE = {
   x1_p: 'Verantwortete die gesamte Google-Maps-Integrationsschicht einer Monitoring-Plattform für Bahninfrastruktur (eigene Marker, Geocoding, Marker-Rotation, Street View, Satellitenansicht) in 50+ gemergten PRs. Baute die Heatmap von Google-Maps-Overlays auf deck.gl (WebGL) mit Lazy-Loading um, leitete die Migration von React Router v5 auf v6 über 30+ Dateien ohne Regressionen, baute ein wiederverwendbares Hintergrund-Polling und eine viewportbasierte Marker-Virtualisierung für 5 Seiten, erstellte 9+ Monitoring-Dashboards von Grund auf und leitete eine Chart-Vereinheitlichung, die ca. 2.100 Zeilen duplizierten Code entfernte. Lieferte 300+ Beiträge.',
   x2_h: 'Lo Agency <span>· Frontend Web Developer</span>',
   x2_w: 'NOV 2022 → JUN 2024',
-  x2_p: '<b>Sahar Food:</b> eigenständig 15+ Seiten und Features in Next.js 13 und TypeScript umgesetzt – mit Englisch, Persisch und Russisch, vollständigem RTL, Swiper/GSAP-Hero-Slider, gemeinsamem SEO-Modul und Jalali-Kalender (33 gemergte PRs). <b>Zargroup:</b> 7+ CMS-basierte Seiten mit Next.js, REST/GraphQL und Strapi gebaut, zweisprachig mit i18n/RTL, und die Startseite in dynamische, CMS-gesteuerte Sektionen umgebaut (60+ Commits in einem Team von 10+).',
+  x2_p: '<b>Sahar Food:</b> eigenständig 15+ Seiten und Features in Next.js 13 und TypeScript umgesetzt – mit Englisch, Persisch und Russisch, vollständigem RTL, Swiper/GSAP-Hero-Slider, gemeinsamem SEO-Modul und Jalali-Kalender (33 gemergte PRs). <b>Zargroup:</b> 7+ CMS-basierte Seiten mit Next.js, REST/GraphQL und Strapi gebaut, zweisprachig mit i18n/RTL, und die Startseite in dynamische, CMS-gesteuerte Sektionen umgebaut (60+ Commits in einem Team von 10+). <b>Feedread:</b> Mitarbeit an einem RSS-Reader mit Vue.js, Nuxt.js, Vuex und Tailwind CSS.',
   x3_h: 'Lo Agency <span>· Frontend Developer Praktikum</span>',
   x3_w: 'APR 2022 → SEP 2022',
   x3_p: 'Responsive UI-Komponenten mit React, HTML, CSS und JavaScript gebaut; an Code-Reviews, Tests und Debugging beteiligt.',
@@ -34,8 +33,10 @@ const DE = {
 
   sk_core: 'Kern', sk_ui: 'UI & Styling', sk_state: 'State & Daten',
   sk_maps: 'Karten & Visualisierung', sk_tools: 'Tools & Praktiken', sk_other: 'Weiteres',
+  sk_design: 'Design & Prototyping', chip_mock: 'Mockups und Prototypen', chip_a11y: 'Barrierefreiheit (WCAG-Kontraste)',
+  chip_virt: 'Virtualisierung großer Datenmengen', chip_review: 'Code-Reviews', chip_ai: 'KI-gestützte Entwicklung',
   chip_strapi: 'Strapi (Headless-CMS)', chip_node: 'Node.js / NestJS (Grundkenntnisse)',
-  cert_seo: 'Suchmaschinenoptimierung (SEO), 30 Stunden', cert_seo_by: 'JAHAD DANESHGAHI TEHERAN · 2024',
+  cert_seo: 'Suchmaschinenoptimierung (SEO), 30 Stunden', cert_seo_by: 'JAHAD DANESHGAHI TEHERAN · 08/2024',
   c_cv: 'Lebenslauf herunterladen (PDF)',
   chip_resp: 'Responsive / Mobile-first', chip_chart: 'Chart-Komponenten-Architektur',
   chip_bundle: 'Bundle-Size-Reduktion', chip_xbrowser: 'Cross-Browser-Kompatibilität', chip_agile: 'Agile / Scrum',
@@ -47,6 +48,8 @@ const DE = {
   p3_h: 'Zargroup · Unternehmenswebsite',
   p3_p: 'CMS-basierte zweisprachige (Persisch/Englisch) Seiten und eine dynamische, CMS-gesteuerte Startseite mit Modals, Karussells und Parallax. Live unter <a href="https://zargroup.ir" target="_blank" rel="noopener">zargroup.ir</a>.',
 
+  p6_h: 'Wortschatz · Vokabel-App',
+  p6_p: 'Eigenes Projekt: eine Lern-App für Deutsch mit Leitner-Karteikarten, gemeinsamem Wörterbuch und täglichen Lesetexten. Englisch und Persisch inkl. RTL, offline-fähig und als PWA auf iPhone und Android installierbar.',
   p4_h: 'Workout Tracker · Praktikumsprojekt',
   p4_p: 'Teamprojekt aus dem Praktikum bei Lo Agency: Nutzer registrieren sich, planen Workouts mit Fälligkeitsdatum und verfolgen tägliche und wöchentliche Statistiken.',
   p5_h: 'Kerio · Praktikumsprojekt',

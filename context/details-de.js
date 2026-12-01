@@ -10,17 +10,19 @@ const DETAILS_DE = {
       '9+ End-to-End-Monitoring-Dashboards von Grund auf erstellt (CPU, RAM, Disk, Device Uptime, GPS Health, Video Profiling, Server Monitoring, Heatmap, Event Score) – inklusive UI, Filter, Charts und REST-API-Anbindung.',
       'Vereinheitlichung der Chart-Komponenten geleitet: ca. 2.100 Zeilen duplizierten Code in 19 Dateien entfernt, ohne Funktionsverlust.',
       'User & Asset Intelligence Dashboard mit Besuchserfassung, PDF/Excel-Export und Sentry Session Replay gebaut.',
+      'Unit- und End-to-End-Tests mit Jest und Playwright automatisiert; Fehler dokumentiert und nachverfolgt.',
       '300+ Beiträge (PRs und Commits) zu Features, Performance-Optimierung und Produktionsstabilität geliefert.'
     ]
   },
   'x-lo-web': {
     sub: 'Frontend Web Developer', when: 'NOV 2022 → JUN 2024',
-    intro: 'Mehrsprachige Unternehmenswebsites für Agenturkunden mit Next.js und TypeScript umgesetzt – in zwei großen Projekten.',
+    intro: 'Mehrsprachige Unternehmenswebsites und Webanwendungen für Agenturkunden mit Next.js, TypeScript und Vue.js umgesetzt, in drei Projekten.',
     points: [
       'Sahar Food: 15+ Seiten und Features eigenständig umgesetzt (Über uns, CSR, Magazin, News, Karriere, Produkt & Kategorie) in Next.js 13 und TypeScript – mit vollständiger Unterstützung für Englisch, Persisch und Russisch und komplettem RTL-Layout.',
       'Sahar Food: Wiederverwendbare UI-Komponenten gebaut (Hero-Slider mit Swiper und GSAP, Navigations-Preloader, Akkordeons, gemeinsames SEO-Modul) und Persischen (Jalali) Kalender integriert – 33 gemergte PRs über 13 Monate.',
       'Zargroup: 7+ CMS-basierte Seiten mit Next.js, TypeScript, REST/GraphQL und einem Strapi-Backend entwickelt, mit vollständiger persisch-englischer Zweisprachigkeit (i18n und RTL).',
-      'Zargroup: Startseite in dynamische, CMS-gesteuerte Sektionen mit responsiven interaktiven Komponenten (Modals, Karussells, Parallax) umgebaut – 60+ Commits in einem Team von 10+ Entwicklern.'
+      'Zargroup: Startseite in dynamische, CMS-gesteuerte Sektionen mit responsiven interaktiven Komponenten (Modals, Karussells, Parallax) umgebaut – 60+ Commits in einem Team von 10+ Entwicklern.',
+      'Feedread: Mitarbeit an einer Webanwendung zum Abonnieren und Kategorisieren von RSS-Feeds mit Vue.js, Nuxt.js, Vuex und Tailwind CSS; Layouts für Auth- und App-Bereich sowie die Header-Komponente umgesetzt.'
     ]
   },
   'x-lo-intern': {
@@ -99,6 +101,19 @@ Object.assign(DETAILS_DE, {
       'Formulare mit Formik und Yup-Validierung; Datenabruf mit Axios.',
       'Backend in NestJS mit TypeORM und PostgreSQL, gegliedert in Controller, Services und Entities; inklusive E-Mail-Einladungs-Ablauf.',
       'Teamworkflow mit Pull Requests und PR-Template, ESLint und Prettier für Codequalität sowie Jest/Testing Library für Tests.'
+    ]
+  }
+});
+
+Object.assign(DETAILS_DE, {
+  'p-wortschatz': {
+    title: 'Wortschatz', sub: 'Eigenes Projekt · 2026',
+    intro: 'Eine Vokabel-App zum Deutschlernen, als persönliches Projekt von Anfang bis Ende umgesetzt. Live unter <a href="https://wortschatz-de.pages.dev" target="_blank" rel="noopener">wortschatz-de.pages.dev</a>.',
+    points: [
+      'Lernen mit Leitner-Karteikarten, gemeinsamem Wörterbuch und täglichen Lesetexten.',
+      'Oberfläche auf Englisch und Persisch inkl. RTL-Unterstützung; offline-fähig und als Web-App (PWA) auf iPhone und Android installierbar.',
+      'Von der Architektur bis zum Release mit Expo/React Native, TypeScript und Supabase umgesetzt.',
+      'Mit KI-Agenten (Claude Code) in kleinen Pull Requests entwickelt, abgesichert durch 800+ Jest-Tests, Strict TypeScript und CI mit GitHub Actions.'
     ]
   }
 });
