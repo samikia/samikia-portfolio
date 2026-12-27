@@ -1,17 +1,16 @@
 const DETAILS = {
   'x-panto': {
-    title: 'PantoHealth GmbH', sub: 'Frontend Developer', when: 'JUL 2024 → OCT 2026 · GERMANY · REMOTE',
+    title: 'PANTOhealth GmbH', sub: 'Frontend Developer (freelance)', when: 'JUL 2024 → OCT 2026 · BERLIN · REMOTE',
     intro: 'Worked as a frontend developer on a railway-infrastructure monitoring platform in an Agile remote team, owning the maps layer and a large share of the monitoring dashboards.',
     points: [
       'Owned the full Google Maps integration layer (Point Detail, Calendar & Trips, Catenary Points): custom markers, geocoding, marker rotation, Street View and satellite mode, across 50+ merged PRs.',
       'Designed the heatmap feature from scratch, then rebuilt its rendering by moving from Google Maps overlays to deck.gl (WebGL) with lazy-loaded modules, improving performance on large datasets and cutting bundle size.',
-      'Led the full migration from React Router v5 to v6 across 30+ files with zero regressions to auth redirects or route guards.',
+      'Migrated React Router v5 to v6 across 30+ files.',
       'Built a reusable background-polling system with progress tracking and cancellation, and added viewport-based virtualization for map markers and polylines, used across 5 monitoring pages.',
       'Created 9+ end-to-end monitoring dashboards from scratch (CPU, RAM, Disk, Device Uptime, GPS Health, Video Profiling, Server Monitoring, Heatmap, Event Score), covering UI, filtering, charting and REST API integration.',
-      'Led a chart-component unification refactor that removed about 2,100 lines of duplicated code across 19 files with no loss of features.',
+      'Unified chart components and removed about 2,100 lines of duplicated code across 19 files.',
       'Built the User & Asset Intelligence dashboard with visit tracking, PDF/Excel export and Sentry session-replay.',
-      'Automated unit and end-to-end tests with Jest and Playwright; documented and tracked bugs.',
-      'Shipped 300+ contributions (PRs and commits) across feature work, performance optimization and production stability.'
+      'Automated unit and end-to-end tests with Jest and Playwright; documented and tracked bugs.'
     ],
     tech: ['React', 'TypeScript', 'Google Maps API', 'deck.gl', 'WebGL', 'React Router', 'Recharts', 'Sentry', 'Jest', 'Playwright', 'jsPDF', 'SheetJS']
   },
@@ -32,9 +31,10 @@ const DETAILS = {
     intro: 'First professional role, after self-taught learning.',
     points: [
       'Built responsive UI components with React, HTML, CSS and JavaScript.',
-      'Took part in code reviews, testing and debugging.'
+      'Took part in code reviews, testing and debugging.',
+      'Backend (Full-Stack Web Development program): contributed to a workout tracker app in a team of three with Node.js and Express, including REST API endpoints for registration/login and training plans (CRUD).'
     ],
-    tech: ['React', 'HTML', 'CSS', 'JavaScript']
+    tech: ['React', 'HTML', 'CSS', 'JavaScript', 'Node.js', 'Express']
   },
   'x-selftaught': {
     title: 'Self-Taught Frontend Development', sub: 'Alongside teaching', when: '2020 → 2022',
@@ -46,7 +46,7 @@ const DETAILS = {
     tech: ['HTML', 'CSS', 'JavaScript', 'React']
   },
   'x-teacher': {
-    title: 'Kalame Mehr Language Institute', sub: 'English Language Teacher', when: '2016 → 2020 · IN-PERSON & ONLINE',
+    title: 'Kalame Mehr Language Institute', sub: 'English Language Teacher', when: '2016 → 2022 · IN-PERSON & ONLINE',
     intro: 'Taught English to learners of all ages and levels, in person and online.',
     points: [
       'Years of teaching built the fluent professional English used in international teams today.',
@@ -55,7 +55,7 @@ const DETAILS = {
     tech: []
   },
   'p-panto': {
-    title: 'Railway monitoring platform', sub: 'PantoHealth', when: 'GOOGLE MAPS JS API · DECK.GL · REACT · TYPESCRIPT',
+    title: 'Railway monitoring platform', sub: 'PANTOhealth', when: 'GOOGLE MAPS JS API · DECK.GL · REACT · TYPESCRIPT',
     intro: 'A railway-infrastructure monitoring platform combining map-based views with real-time monitoring dashboards.',
     points: [
       'Google Maps integration across Point Detail, Calendar & Trips and Catenary Points: custom markers, geocoding, marker rotation, Street View and satellite mode.',
@@ -116,6 +116,17 @@ Object.assign(DETAILS, {
 });
 
 Object.assign(DETAILS, {
+  'p-tracker': {
+    title: 'Bewerbungs-Tracker', sub: 'Own project · 2026', when: 'NEXT.JS 16 · TYPESCRIPT · GEMINI API · SQLITE',
+    intro: 'A local job-application dashboard I built to manage my own applications.',
+    points: [
+      'Paste a job ad and the Gemini API extracts and structures all fields (company, role, salary, requirements).',
+      'Plain files in Git as the source of truth, with a SQLite working copy.',
+      'Built with AI agents (Claude Code) from persistent agent instructions and a written app plan.',
+      'Covered by 86 Vitest tests plus Playwright E2E tests.'
+    ],
+    tech: ['Next.js 16', 'TypeScript', 'Gemini API', 'SQLite', 'Vitest', 'Playwright']
+  },
   'p-wortschatz': {
     title: 'Wortschatz', sub: 'Own project · 2026', when: 'EXPO / REACT NATIVE · TYPESCRIPT · SUPABASE · PWA',
     intro: 'A vocabulary app for learning German, built end to end as a personal project. Live at <a href="https://wortschatz-de.pages.dev" target="_blank" rel="noopener">wortschatz-de.pages.dev</a>.',

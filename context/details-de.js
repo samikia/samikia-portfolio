@@ -1,17 +1,16 @@
 const DETAILS_DE = {
   'x-panto': {
-    sub: 'Frontend Developer', when: 'JUL 2024 → OKT 2026 · DEUTSCHLAND · REMOTE',
+    sub: 'Frontend Developer (freiberuflich)', when: 'JUL 2024 → OKT 2026 · BERLIN · REMOTE',
     intro: 'Arbeitete als Frontend Developer an einer Monitoring-Plattform für Bahninfrastruktur in einem agilen Remote-Team und verantwortete die Kartenschicht sowie einen großen Teil der Monitoring-Dashboards.',
     points: [
       'Gesamte Google-Maps-Integrationsschicht verantwortet (Point Detail, Calendar & Trips, Catenary Points): eigene Marker, Geocoding, Marker-Rotation, Street View und Satellitenansicht in 50+ gemergten PRs.',
       'Heatmap-Feature von Grund auf entworfen und das Rendering anschließend von Google-Maps-Overlays auf deck.gl (WebGL) mit Lazy-Loading umgestellt – bessere Performance bei großen Datensätzen und kleineres Bundle.',
-      'Vollständige Migration von React Router v5 auf v6 über 30+ Dateien geleitet, ohne Regressionen bei Auth-Redirects oder Route Guards.',
+      'React Router v5 auf v6 über 30+ Dateien migriert.',
       'Wiederverwendbares Hintergrund-Polling mit Fortschrittsanzeige und Abbruch gebaut sowie viewportbasierte Virtualisierung für Marker und Polylinien ergänzt, im Einsatz auf 5 Monitoring-Seiten.',
       '9+ End-to-End-Monitoring-Dashboards von Grund auf erstellt (CPU, RAM, Disk, Device Uptime, GPS Health, Video Profiling, Server Monitoring, Heatmap, Event Score) – inklusive UI, Filter, Charts und REST-API-Anbindung.',
-      'Vereinheitlichung der Chart-Komponenten geleitet: ca. 2.100 Zeilen duplizierten Code in 19 Dateien entfernt, ohne Funktionsverlust.',
+      'Diagramm-Komponenten vereinheitlicht und rund 2.100 Zeilen duplizierten Code in 19 Dateien entfernt.',
       'User & Asset Intelligence Dashboard mit Besuchserfassung, PDF/Excel-Export und Sentry Session Replay gebaut.',
-      'Unit- und End-to-End-Tests mit Jest und Playwright automatisiert; Fehler dokumentiert und nachverfolgt.',
-      '300+ Beiträge (PRs und Commits) zu Features, Performance-Optimierung und Produktionsstabilität geliefert.'
+      'Unit- und End-to-End-Tests mit Jest und Playwright automatisiert; Fehler dokumentiert und nachverfolgt.'
     ]
   },
   'x-lo-web': {
@@ -30,7 +29,8 @@ const DETAILS_DE = {
     intro: 'Erste berufliche Station nach dem autodidaktischen Lernen.',
     points: [
       'Responsive UI-Komponenten mit React, HTML, CSS und JavaScript gebaut.',
-      'An Code-Reviews, Tests und Debugging beteiligt.'
+      'An Code-Reviews, Tests und Debugging beteiligt.',
+      'Backend (Programm „Full-Stack Web Development“): Mitarbeit an einer Workout-Tracker-App im Dreierteam mit Node.js und Express, u. a. REST-API-Endpunkte für Registrierung/Login und Trainingspläne (CRUD).'
     ]
   },
   'x-selftaught': {
@@ -42,7 +42,7 @@ const DETAILS_DE = {
     ]
   },
   'x-teacher': {
-    sub: 'Englischlehrer', when: '2016 → 2020 · VOR ORT & ONLINE',
+    sub: 'Englischlehrer', when: '2016 → 2022 · VOR ORT & ONLINE',
     intro: 'Englisch für Lernende aller Altersgruppen und Niveaus unterrichtet – vor Ort und online.',
     points: [
       'Die Lehrjahre haben das fließende Berufsenglisch geprägt, das ich heute in internationalen Teams nutze.',
@@ -50,7 +50,7 @@ const DETAILS_DE = {
     ]
   },
   'p-panto': {
-    title: 'Bahn-Monitoring-Plattform', sub: 'PantoHealth',
+    title: 'Bahn-Monitoring-Plattform', sub: 'PANTOhealth',
     intro: 'Eine Monitoring-Plattform für Bahninfrastruktur, die kartenbasierte Ansichten mit Echtzeit-Dashboards verbindet.',
     points: [
       'Google-Maps-Integration in Point Detail, Calendar & Trips und Catenary Points: eigene Marker, Geocoding, Marker-Rotation, Street View und Satellitenansicht.',
@@ -106,6 +106,16 @@ Object.assign(DETAILS_DE, {
 });
 
 Object.assign(DETAILS_DE, {
+  'p-tracker': {
+    title: 'Bewerbungs-Tracker', sub: 'Eigenes Projekt · 2026',
+    intro: 'Ein lokales Bewerbungs-Dashboard zur Verwaltung meiner eigenen Bewerbungen.',
+    points: [
+      'Aus eingefügtem Anzeigentext extrahiert und strukturiert die Gemini-API alle Felder (Firma, Rolle, Gehalt, Anforderungen).',
+      'Dateien in Git als Quelle, SQLite als Arbeitskopie.',
+      'Mit KI-Agenten (Claude Code) über persistente Agent-Instruktionen und einen schriftlichen App-Plan gebaut.',
+      'Abgesichert durch 86 Vitest-Tests und Playwright-E2E-Tests.'
+    ]
+  },
   'p-wortschatz': {
     title: 'Wortschatz', sub: 'Eigenes Projekt · 2026',
     intro: 'Eine Vokabel-App zum Deutschlernen, als persönliches Projekt von Anfang bis Ende umgesetzt. Live unter <a href="https://wortschatz-de.pages.dev" target="_blank" rel="noopener">wortschatz-de.pages.dev</a>.',

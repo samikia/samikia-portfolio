@@ -1,22 +1,22 @@
 const DE = {
-  role: 'Frontend Developer · React / Next.js / Vue.js / Karten',
-  status: 'Ab sofort in Vollzeit verfügbar',
-  lede: `Frontend Developer mit <strong>über 4 Jahren</strong> Berufserfahrung in React, TypeScript und Next.js, nach einem
-    bewussten Quereinstieg aus der Lehrtätigkeit, dazu praktische Erfahrung mit Vue.js und Nuxt.js. Die Erfahrung reicht
-    von mehrsprachigen, CMS-gestützten Unternehmenswebsites mit wiederverwendbaren Komponenten bis zu
-    <strong>komplexen Echtzeit-Monitoring-Plattformen mit Google Maps und WebGL</strong>. Bei der PantoHealth GmbH war ich
-    verantwortlich für die gesamte Kartenintegration, 9+ Monitoring-Dashboards sowie Refactorings, die rund 2.100 Zeilen
-    duplizierten Code entfernten. Stark in Performance-Optimierung, sauberer UI-Architektur und der Zusammenarbeit in
-    agilen Teams.`,
+  role: 'Frontend Developer · React · TypeScript · Next.js · Vue.js',
+  status: 'Vollzeit nach Absprache verfügbar',
+  lede: `Frontend Developer mit <strong>über 4 Jahren</strong> Berufserfahrung in TypeScript-basierten Webanwendungen,
+    Schwerpunkt React und Next.js, dazu Projekterfahrung mit Vue.js, Nuxt.js und Vuex. Über zwei Jahre bei der
+    PANTOhealth GmbH an einer <strong>Monitoring-Plattform für Bahninfrastruktur</strong>, verantwortlich für die gesamte
+    Kartenintegration und neun Monitoring-Dashboards mit REST-API-Anbindung. Qualitätsbewusst: automatisierte Unit- und
+    E2E-Tests mit Jest und Playwright, im eigenen Projekt 800+ Jest-Tests und CI mit GitHub Actions. KI-gestützte
+    Entwicklung mit Claude Code. Fokus auf wartbare UI-Architektur, Codequalität und agile Zusammenarbeit.`,
   lang_en: 'Englisch <b>Fließend (C1)</b>',
-  lang_de: 'Deutsch <b>Gute Kenntnisse (B1)</b>',
+  lang_de: 'Deutsch <b>Gute Kenntnisse (B2)</b>',
   lang_fa: 'Persisch <b>Muttersprache</b>',
-  edu_ma: 'Ausbildung <b>M.A. Englischdidaktik · Islamic Azad University, 2011–2016</b>',
+  location: 'Wohnort <b>Darmstadt</b>',
+  edu_ma: 'Ausbildung <b>M.A. Didaktik der englischen Sprache · Islamic Azad University, 2014–2016</b>',
   edu_ba: '<b>B.A. Englische Literatur · Jahad Daneshgahi University, 2006–2011</b>',
 
-  x1_h: 'PantoHealth GmbH <span>· Frontend Developer</span>',
-  x1_w: 'JUL 2024 → OKT 2026 · DEUTSCHLAND · REMOTE',
-  x1_p: 'Verantwortete die gesamte Google-Maps-Integrationsschicht einer Monitoring-Plattform für Bahninfrastruktur (eigene Marker, Geocoding, Marker-Rotation, Street View, Satellitenansicht) in 50+ gemergten PRs. Baute die Heatmap von Google-Maps-Overlays auf deck.gl (WebGL) mit Lazy-Loading um, leitete die Migration von React Router v5 auf v6 über 30+ Dateien ohne Regressionen, baute ein wiederverwendbares Hintergrund-Polling und eine viewportbasierte Marker-Virtualisierung für 5 Seiten, erstellte 9+ Monitoring-Dashboards von Grund auf und leitete eine Chart-Vereinheitlichung, die ca. 2.100 Zeilen duplizierten Code entfernte. Lieferte 300+ Beiträge.',
+  x1_h: 'PANTOhealth GmbH <span>· Frontend Developer (freiberuflich)</span>',
+  x1_w: 'JUL 2024 → OKT 2026 · BERLIN · REMOTE',
+  x1_p: 'Verantwortete die gesamte Google-Maps-Integrationsschicht einer Monitoring-Plattform für Bahninfrastruktur (eigene Marker, Geocoding, Marker-Rotation, Street View, Satellitenansicht) in 50+ gemergten PRs. Baute die Heatmap von Google-Maps-Overlays auf deck.gl (WebGL) mit Lazy-Loading um, migrierte React Router v5 auf v6 über 30+ Dateien, baute ein wiederverwendbares Hintergrund-Polling und eine viewportbasierte Marker-Virtualisierung für 5 Seiten, erstellte 9+ Monitoring-Dashboards von Grund auf vereinheitlichte die Diagramm-Komponenten (ca. 2.100 Zeilen duplizierten Code entfernt) und automatisierte Unit- und E2E-Tests mit Jest und Playwright.',
   x2_h: 'Lo Agency <span>· Frontend Web Developer</span>',
   x2_w: 'NOV 2022 → JUN 2024',
   x2_p: '<b>Sahar Food:</b> eigenständig 15+ Seiten und Features in Next.js 13 und TypeScript umgesetzt – mit Englisch, Persisch und Russisch, vollständigem RTL, Swiper/GSAP-Hero-Slider, gemeinsamem SEO-Modul und Jalali-Kalender (33 gemergte PRs). <b>Zargroup:</b> 7+ CMS-basierte Seiten mit Next.js, REST/GraphQL und Strapi gebaut, zweisprachig mit i18n/RTL, und die Startseite in dynamische, CMS-gesteuerte Sektionen umgebaut (60+ Commits in einem Team von 10+). <b>Feedread:</b> Mitarbeit an einem RSS-Reader mit Vue.js, Nuxt.js, Vuex und Tailwind CSS.',
@@ -35,13 +35,13 @@ const DE = {
   sk_maps: 'Karten & Visualisierung', sk_tools: 'Tools & Praktiken', sk_other: 'Weiteres',
   sk_design: 'Design & Prototyping', chip_mock: 'Mockups und Prototypen', chip_a11y: 'Barrierefreiheit (WCAG-Kontraste)',
   chip_virt: 'Virtualisierung großer Datenmengen', chip_review: 'Code-Reviews', chip_ai: 'KI-gestützte Entwicklung',
-  chip_strapi: 'Strapi (Headless-CMS)', chip_node: 'Node.js / NestJS (Grundkenntnisse)',
+  chip_strapi: 'Strapi (Headless-CMS)', chip_node: 'NestJS (Grundkenntnisse)',
   cert_seo: 'Suchmaschinenoptimierung (SEO), 30 Stunden', cert_seo_by: 'JAHAD DANESHGAHI TEHERAN · 08/2024',
   c_cv: 'Lebenslauf herunterladen (PDF)',
   chip_resp: 'Responsive / Mobile-first', chip_chart: 'Chart-Komponenten-Architektur',
   chip_bundle: 'Bundle-Size-Reduktion', chip_xbrowser: 'Cross-Browser-Kompatibilität', chip_agile: 'Agile / Scrum',
 
-  p1_h: 'Bahn-Monitoring-Plattform · PantoHealth',
+  p1_h: 'Bahn-Monitoring-Plattform · PANTOhealth',
   p1_p: 'Google-Maps-Integrationsschicht, mit deck.gl neu aufgebaute WebGL-Heatmap, viewportbasierte Marker-Virtualisierung und 9+ Monitoring-Dashboards (CPU, RAM, Disk, GPS-Health, Event Score u. v. m.) mit PDF/Excel-Export und Sentry Session Replay.',
   p2_h: 'Sahar Food · Unternehmenswebsite',
   p2_p: '15+ Seiten eigenständig umgesetzt – auf Englisch, Persisch und Russisch mit vollständigem RTL-Layout, wiederverwendbaren UI-Komponenten, gemeinsamem SEO-Modul und Jalali-Kalender-Unterstützung.',
@@ -50,6 +50,8 @@ const DE = {
 
   p6_h: 'Wortschatz · Vokabel-App',
   p6_p: 'Eigenes Projekt: eine Lern-App für Deutsch mit Leitner-Karteikarten, gemeinsamem Wörterbuch und täglichen Lesetexten. Englisch und Persisch inkl. RTL, offline-fähig und als PWA auf iPhone und Android installierbar.',
+  p7_h: 'Bewerbungs-Tracker · Bewerbungs-Dashboard',
+  p7_p: 'Lokale App mit Next.js 16 und TypeScript zur Verwaltung meiner Bewerbungen: Aus eingefügtem Anzeigentext extrahiert und strukturiert die Gemini-API alle Felder.',
   p4_h: 'Workout Tracker · Praktikumsprojekt',
   p4_p: 'Teamprojekt aus dem Praktikum bei Lo Agency: Nutzer registrieren sich, planen Workouts mit Fälligkeitsdatum und verfolgen tägliche und wöchentliche Statistiken.',
   p5_h: 'Kerio · Praktikumsprojekt',
